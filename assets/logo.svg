@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="44" viewBox="0 0 190 44" role="img" aria-label="FinPilot">
+  <rect x="2" y="5" width="34" height="34" rx="10" fill="#376B91"/>
+  <rect x="2.5" y="5.5" width="33" height="33" rx="9.5" fill="none" stroke="#7CA6C9" stroke-opacity=".5"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(7 10)">
+    <path d="M3 21 11 12l5 5 8-10"/><path d="M17 7h7v7"/>
+  </g>
+  <text x="46" y="28" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Fin<tspan fill="#A3B18A">Pilot</tspan></text>
+</svg>

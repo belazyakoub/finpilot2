@@ -1,0 +1,38 @@
+# Appearance follows the viewer's choice in Streamlit's Settings > Theme (Light / Dark / Use system setting).
+[theme]
+font = "sans serif"
+
+[theme.light]
+primaryColor = "#1F4568"
+backgroundColor = "#F7F9FC"
+secondaryBackgroundColor = "#EAF2F8"
+textColor = "#263445"
+borderColor = "#E5EAF0"
+
+[theme.dark]
+primaryColor = "#3F78A3"
+backgroundColor = "#0F2338"
+secondaryBackgroundColor = "#162F4A"
+textColor = "#E6EDF5"
+borderColor = "#2B4B69"
+
+[theme.light.sidebar]
+backgroundColor = "#142B45"
+secondaryBackgroundColor = "#1F4568"
+textColor = "#D6E5F2"
+primaryColor = "#A3B18A"
+borderColor = "#1F4568"
+
+[theme.dark.sidebar]
+backgroundColor = "#142B45"
+secondaryBackgroundColor = "#1F4568"
+textColor = "#D6E5F2"
+primaryColor = "#A3B18A"
+borderColor = "#1F4568"
+
+[server]
+maxUploadSize = 10
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false

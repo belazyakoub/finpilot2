@@ -1,0 +1,6 @@
+date,description,amount,party,approved_by
+2025-03-02,Office supplies,12000,Supplier A,Manager
+2025-03-04,Office supplies,12000,Supplier A,Manager
+2025-03-08,Maintenance,15000,Supplier B,Manager
+2025-03-13,Consulting,480000,Supplier C,
+2025-03-16,Transport,9000,Supplier D,Manager
